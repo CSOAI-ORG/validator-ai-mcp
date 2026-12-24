@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "validator-ai-mcp"
-version = "1.0.11"
+version = "1.0.12"
 readme = "README.md"
 description = "AI-powered validator ai MCP server for agents. Supports validate json, validate email, validate url. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,5 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-validator-ai-mcp = "server:main"
-validator_ai_mcp = "server:main"
+validator-ai-mcp = "validator_ai_mcp.server:main"
+validator_ai_mcp = "validator_ai_mcp.server:main"
+
+[tool.setuptools]
+packages = ["validator_ai_mcp"]
